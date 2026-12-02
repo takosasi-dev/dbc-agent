@@ -1,5 +1,7 @@
 # DBC (agent)
 
+![DBC (agent)。ランプ付きの段が並ぶサーバと、その前の unit ごとの負荷の柱(1 本だけ赤い)](docs/hero.png)
+
 Linux サーバの **systemd unit 単位**の負荷と、**待たされ率(PSI)** を集めて
 HTTP API で返す常駐エージェント。サーバ側のリポジトリ。
 
